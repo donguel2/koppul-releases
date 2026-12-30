@@ -1,9 +1,9 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "shell": "45.8.2",
-  "file": "app-1.2.1.kup",
-  "size": 12134768,
-  "sha": "4c434b62599b061c2f59c7683ccae80ef2b2beb839a7f122a7c7fd57c4045422",
-  "notes": "소자처럼 반복되는 물체가 많은 모델이 훨씬 부드럽게 움직입니다",
+  "file": "app-1.2.2.kup",
+  "size": 12134872,
+  "sha": "0c76fe7f212ca36d8bb1af21ae4942a0847f75f047b126d78da7dd46902b44a6",
+  "notes": "모델 슬라이더를 끌 때 끊기던 문제를 고치고 훨씬 빠르게 했습니다",
   "page": "https://github.com/donguel2/koppul-releases/releases/latest"
 }
