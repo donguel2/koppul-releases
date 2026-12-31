@@ -1,9 +1,9 @@
 {
-  "version": "1.2.6",
+  "version": "1.2.7",
   "shell": "45.8.2",
-  "file": "app-1.2.6.kup",
-  "size": 18621105,
-  "sha": "f88eeb732b6d6b84ffc7ec4b5c0489d5e8fc247893de5e183667f945c1700416",
-  "notes": "렌더 → 광택에서 금속 스튜디오와 반사 조명 각도·세기·빛 번짐을 조절합니다. 레이트레이스는 화면 속 부품의 반사와 틈새 음영을 계산하며 PNG 저장에도 적용됩니다. AI 채팅의 사진·링크 생성 옵션에서 금속 부품에 광택 자동 적용을 켤 수 있습니다.",
+  "file": "app-1.2.7.kup",
+  "size": 18621205,
+  "sha": "8fa6ac154f72df82bde35aa4591559c68ddca22987030000288c3b761102049d",
+  "notes": "사진·링크 채팅과 사진으로 3D 만들기에서 TripoSR 장치와 정밀도를 자동으로 선택합니다. GPU 사용이 불가능하면 자동 정밀도는 CPU 128³으로 전환됩니다. 수동 설정도 가능합니다.",
   "page": "https://github.com/donguel2/koppul-releases/releases/latest"
 }
