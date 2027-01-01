@@ -1,9 +1,9 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "shell": "45.8.2",
-  "file": "app-1.6.0.kup",
-  "size": 18952926,
-  "sha": "06e01ddfd4040c6fb07b8c34e3cb0223897f0afefc7cb6464cc78e48f6084fe5",
-  "notes": "광센서 그림용 기능 세 가지를 더했습니다: 깍지 전극, 빛 세기 분포 그림(측정한 숫자표도 넣을 수 있음), 방향 축 화살표. AI가 휜 이미지센서·도파로 광검출기 같은 광센서 그림을 더 또렷하게 그립니다.",
+  "file": "app-1.7.0.kup",
+  "size": 18954334,
+  "sha": "a9a30ce7500866e3f0e5fb6aad5ef69414cd99870919a0ae51282163379d9c63",
+  "notes": "층만 적으면(예: glass, ITO, ZnO 2층, PbS-TBAI 8층, Au) AI 없이 바로 그립니다. 가려지거나 겹치거나 흐린 이름표를 저절로 고칩니다. AI가 완성된 화면을 직접 보고 확인합니다.",
   "page": "https://github.com/donguel2/koppul-releases/releases/latest"
 }
