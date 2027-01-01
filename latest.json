@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "shell": "45.8.2",
-  "file": "app-1.5.0.kup",
-  "size": 18942466,
-  "sha": "5b1cfda2beebe1a7ecf0a1b7f84587f693bd9e2c57a05fd91a3cde8cf4f6b463",
-  "notes": "AI에게 맡기면 만들어지는 과정이 3D 화면에 바로바로 보입니다. 보는 동안 자유롭게 돌려 볼 수 있고, AI 설정에서 끌 수도 있습니다.",
+  "file": "app-1.5.1.kup",
+  "size": 18945065,
+  "sha": "7b28fe64472045161bf5490941051983fff7277c8432418c24bf78020d3faa7d",
+  "notes": "ChatGPT로 만들 때 기다리는 시간을 줄이려고 한 번에 만들도록 했습니다. 과정을 보고 싶으면 AI 설정에서 '나눠서 만들기'를 켜세요.",
   "page": "https://github.com/donguel2/koppul-releases/releases/latest"
 }
