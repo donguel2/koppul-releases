@@ -1,9 +1,9 @@
 {
-  "version": "1.7.0",
+  "version": "1.7.1",
   "shell": "45.8.2",
-  "file": "app-1.7.0.kup",
-  "size": 18954334,
-  "sha": "a9a30ce7500866e3f0e5fb6aad5ef69414cd99870919a0ae51282163379d9c63",
-  "notes": "층만 적으면(예: glass, ITO, ZnO 2층, PbS-TBAI 8층, Au) AI 없이 바로 그립니다. 가려지거나 겹치거나 흐린 이름표를 저절로 고칩니다. AI가 완성된 화면을 직접 보고 확인합니다.",
+  "file": "app-1.7.1.kup",
+  "size": 18955520,
+  "sha": "9647c0d262f0a32e834ceb5ef9e29cce98a82a044de27b88ab46a7086a76ed25",
+  "notes": "실제 두께 비율로 그리면 모든 층이 적은 두께 그대로 나옵니다. 너무 두꺼운 기판만 줄여 그리고 이름표에 not to scale로 밝힙니다. 보통 그림의 모습은 그대로입니다.",
   "page": "https://github.com/donguel2/koppul-releases/releases/latest"
 }
