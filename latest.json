@@ -1,9 +1,9 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "shell": "45.8.2",
-  "file": "app-1.8.0.kup",
-  "size": 18971343,
-  "sha": "ce4c873cc0ddb7bc0967693c1bcd3a512e6f9480295c694c0566125446b5c0d8",
-  "notes": "바닥 그림자가 부드러워졌습니다. 물체 밑은 진하고 멀수록 퍼지며, 유리에도 그림자가 집니다(렌더 설정의 주변 환경에서 끌 수 있음). 계산 파일(POSCAR, CHGCAR, LOCPOT, cube)을 바로 열어 원자와 전자 밀도 표면을 그립니다.",
+  "file": "app-1.9.0.kup",
+  "size": 18978288,
+  "sha": "8d02e29991b9a8163ba5a04e02496220efc05a793477ace70c3b863735a92a58",
+  "notes": "그림으로 저장에 Cycles가 생겼습니다. 가장 사실적으로 그려 주고 무료입니다. 처음 한 번만 약 400MB를 받으면 되고 따로 설치할 것은 없습니다. 작게(1280×720) 저장하는 크기도 넣었습니다.",
   "page": "https://github.com/donguel2/koppul-releases/releases/latest"
 }
